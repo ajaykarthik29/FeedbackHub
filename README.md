@@ -6,7 +6,6 @@
 
 <p align="center">
   <a href="https://feedback-hub-wine.vercel.app">Live Demo</a> •
-  <a href="https://github.com/ajaykarthik29/FeedbackHub">GitHub Repository</a> •
   <a href="https://feedbackhub-api-wc90.onrender.com">Backend API</a>
 </p>
 
