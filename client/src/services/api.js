@@ -1,8 +1,7 @@
-
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "https://feedbackhub-api-wc90.onrender.com/api",
   headers: {
     "Content-Type": "application/json"
   }
